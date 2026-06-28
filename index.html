@@ -1,0 +1,922 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>罗蕾 Reyna | 品牌女装全域经营负责人</title>
+  <meta name="description" content="罗蕾 Reyna 的个人品牌主页。品牌女装全域经营负责人，覆盖商品企划、人群运营、平台增长与品牌电商。">
+  <style>
+    :root {
+      --ink: #0d0d0d;
+      --paper: #fbfaf8;
+      --white: #ffffff;
+      --soft: #f1eee9;
+      --line: #ded8cf;
+      --muted: #6d6860;
+      --chocolate: #342018;
+      --chocolate-soft: #5a3a2d;
+      --blue: #002fa7;
+      --blue-soft: #e8edff;
+      --radius: 8px;
+      font-family: "Inter", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      letter-spacing: 0;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .wrap {
+      width: min(1180px, calc(100% - 44px));
+      margin: 0 auto;
+    }
+
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(251, 250, 248, .92);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav-inner {
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .brand strong {
+      font-size: 18px;
+      line-height: 1;
+      white-space: nowrap;
+    }
+
+    .brand span {
+      color: var(--muted);
+      font-size: 12px;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      color: #4b4741;
+      font-size: 13px;
+      white-space: nowrap;
+    }
+
+    .nav-links a {
+      padding: 9px 0;
+    }
+
+    .nav-links .contact-link {
+      padding: 10px 14px;
+      color: var(--blue);
+      border: 1px solid var(--blue);
+      border-radius: var(--radius);
+      font-weight: 700;
+    }
+
+    .hero {
+      padding: 54px 0 72px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.03fr) minmax(360px, .72fr);
+      gap: clamp(34px, 5vw, 72px);
+      align-items: stretch;
+    }
+
+    .hero-main {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 680px;
+      padding: 26px 0 0;
+    }
+
+    .kicker {
+      margin: 0 0 22px;
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(58px, 9vw, 124px);
+      line-height: .86;
+      letter-spacing: 0;
+      max-width: 720px;
+    }
+
+    .title-cn {
+      margin: 30px 0 0;
+      color: var(--chocolate);
+      font-size: clamp(28px, 4.2vw, 54px);
+      line-height: 1.1;
+      font-weight: 760;
+      max-width: 820px;
+    }
+
+    .title-en {
+      margin: 12px 0 0;
+      color: var(--muted);
+      font-size: clamp(16px, 1.9vw, 23px);
+      line-height: 1.5;
+      max-width: 760px;
+    }
+
+    .summary {
+      margin-top: 46px;
+      max-width: 820px;
+      display: grid;
+      grid-template-columns: 160px minmax(0, 1fr);
+      gap: 28px;
+      padding-top: 28px;
+      border-top: 1px solid var(--ink);
+    }
+
+    .summary b {
+      color: var(--blue);
+      font-size: 13px;
+      line-height: 1.5;
+      text-transform: uppercase;
+    }
+
+    .summary p {
+      margin: 0;
+      color: #282520;
+      font-size: 18px;
+      line-height: 1.9;
+    }
+
+    .hero-aside {
+      display: grid;
+      grid-template-rows: minmax(360px, 1fr) auto;
+      gap: 18px;
+    }
+
+    .hero-image {
+      width: 100%;
+      height: 100%;
+      min-height: 420px;
+      object-fit: cover;
+      object-position: center right;
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+      filter: saturate(.9) contrast(1.02);
+    }
+
+    .contact-panel {
+      display: grid;
+      gap: 12px;
+      padding: 22px;
+      color: var(--white);
+      background: var(--chocolate);
+      border-radius: var(--radius);
+    }
+
+    .contact-panel p {
+      margin: 0;
+      color: rgba(255, 255, 255, .7);
+      font-size: 12px;
+      font-weight: 750;
+      text-transform: uppercase;
+    }
+
+    .contact-panel a,
+    .contact-panel span {
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      color: var(--white);
+      font-size: 14px;
+      line-height: 1.45;
+      border-top: 1px solid rgba(255, 255, 255, .18);
+      padding-top: 12px;
+    }
+
+    .contact-panel b {
+      color: rgba(255, 255, 255, .64);
+      font-weight: 600;
+    }
+
+    .metrics {
+      padding: 34px 0;
+      background: var(--ink);
+      color: var(--white);
+    }
+
+    .metric-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1px;
+      background: rgba(255, 255, 255, .18);
+      border: 1px solid rgba(255, 255, 255, .18);
+    }
+
+    .metric {
+      min-height: 150px;
+      padding: 24px;
+      background: var(--ink);
+    }
+
+    .metric strong {
+      display: block;
+      color: var(--white);
+      font-size: clamp(32px, 4.8vw, 58px);
+      line-height: .9;
+      font-weight: 780;
+    }
+
+    .metric span {
+      display: block;
+      margin-top: 14px;
+      color: rgba(255, 255, 255, .68);
+      font-size: 13px;
+      line-height: 1.55;
+    }
+
+    section {
+      padding: 86px 0;
+    }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: minmax(240px, 380px) minmax(0, 1fr);
+      gap: clamp(28px, 5vw, 78px);
+      align-items: start;
+      margin-bottom: 38px;
+    }
+
+    .section-label {
+      margin: 0;
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 850;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .section-head h2 {
+      margin: 12px 0 0;
+      font-size: clamp(34px, 5vw, 66px);
+      line-height: .98;
+      letter-spacing: 0;
+      max-width: 620px;
+    }
+
+    .section-head p {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 17px;
+      line-height: 1.85;
+      max-width: 680px;
+    }
+
+    .framework {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+      background: var(--white);
+    }
+
+    .pillar {
+      min-height: 280px;
+      padding: 28px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      background: var(--paper);
+    }
+
+    .pillar .num {
+      color: var(--blue);
+      font-size: 13px;
+      font-weight: 850;
+    }
+
+    .pillar h3 {
+      margin: 58px 0 16px;
+      color: var(--chocolate);
+      font-size: 26px;
+      line-height: 1.15;
+    }
+
+    .pillar p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.75;
+    }
+
+    .proof {
+      background: var(--soft);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .proof-layout {
+      display: grid;
+      grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr);
+      gap: clamp(30px, 5vw, 72px);
+      align-items: start;
+    }
+
+    .proof-statement {
+      position: sticky;
+      top: 104px;
+    }
+
+    .proof-statement h2 {
+      margin: 0;
+      font-size: clamp(36px, 5.8vw, 76px);
+      line-height: .98;
+      color: var(--chocolate);
+    }
+
+    .proof-statement p {
+      margin: 24px 0 0;
+      color: var(--muted);
+      font-size: 17px;
+      line-height: 1.85;
+    }
+
+    .proof-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    .proof-item {
+      padding: 28px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+    }
+
+    .proof-item small {
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 850;
+      text-transform: uppercase;
+    }
+
+    .proof-item h3 {
+      margin: 12px 0 0;
+      font-size: clamp(22px, 2.7vw, 34px);
+      line-height: 1.16;
+    }
+
+    .proof-item p {
+      margin: 16px 0 0;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.78;
+    }
+
+    .career {
+      background: var(--paper);
+    }
+
+    .career-list {
+      border-top: 1px solid var(--ink);
+    }
+
+    .career-item {
+      display: grid;
+      grid-template-columns: 190px minmax(220px, .72fr) minmax(0, 1fr);
+      gap: 28px;
+      padding: 28px 0;
+      border-bottom: 1px solid var(--line);
+      align-items: start;
+    }
+
+    .career-item time {
+      color: var(--blue);
+      font-size: 13px;
+      font-weight: 850;
+      line-height: 1.5;
+    }
+
+    .career-item h3 {
+      margin: 0;
+      font-size: 22px;
+      line-height: 1.24;
+    }
+
+    .career-item .role {
+      margin: 9px 0 0;
+      color: var(--chocolate-soft);
+      font-size: 13px;
+      line-height: 1.45;
+      font-weight: 760;
+    }
+
+    .career-item p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.78;
+    }
+
+    .selected {
+      color: var(--white);
+      background: var(--chocolate);
+    }
+
+    .selected .section-label,
+    .selected .kicker {
+      color: #6f8cff;
+    }
+
+    .selected .section-head h2,
+    .selected .section-head p {
+      color: var(--white);
+    }
+
+    .selected .section-head p {
+      color: rgba(255, 255, 255, .72);
+    }
+
+    .selected-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1px;
+      background: rgba(255, 255, 255, .18);
+      border: 1px solid rgba(255, 255, 255, .18);
+    }
+
+    .selected-card {
+      min-height: 250px;
+      padding: 28px;
+      background: var(--chocolate);
+    }
+
+    .selected-card b {
+      color: #6f8cff;
+      font-size: 12px;
+      text-transform: uppercase;
+    }
+
+    .selected-card h3 {
+      margin: 42px 0 14px;
+      font-size: 25px;
+      line-height: 1.16;
+    }
+
+    .selected-card p {
+      margin: 0;
+      color: rgba(255, 255, 255, .72);
+      font-size: 15px;
+      line-height: 1.76;
+    }
+
+    .contact {
+      padding: 78px 0 88px;
+    }
+
+    .contact-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(280px, 390px);
+      gap: clamp(30px, 5vw, 80px);
+      align-items: end;
+      padding-top: 34px;
+      border-top: 1px solid var(--ink);
+    }
+
+    .contact h2 {
+      margin: 0;
+      font-size: clamp(40px, 7vw, 92px);
+      line-height: .9;
+      max-width: 820px;
+    }
+
+    .contact p {
+      margin: 28px 0 0;
+      color: var(--muted);
+      font-size: 17px;
+      line-height: 1.85;
+      max-width: 720px;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .contact-item {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--line);
+      color: #26231f;
+      font-size: 15px;
+      line-height: 1.4;
+    }
+
+    .contact-item b {
+      color: var(--blue);
+    }
+
+    footer {
+      padding: 26px 0 38px;
+      color: var(--muted);
+      font-size: 12px;
+      text-align: center;
+      border-top: 1px solid var(--line);
+    }
+
+    @media (max-width: 980px) {
+      .nav-links {
+        display: none;
+      }
+
+      .hero-layout,
+      .section-head,
+      .proof-layout,
+      .contact-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-main {
+        min-height: auto;
+      }
+
+      .summary {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .metric-grid,
+      .framework,
+      .selected-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .proof-statement {
+        position: static;
+      }
+
+      .career-item {
+        grid-template-columns: 140px minmax(0, 1fr);
+      }
+
+      .career-item p {
+        grid-column: 2;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .wrap {
+        width: min(100% - 28px, 1180px);
+      }
+
+      .nav-inner {
+        min-height: 64px;
+      }
+
+      .brand span {
+        display: none;
+      }
+
+      .hero {
+        padding: 34px 0 52px;
+      }
+
+      .hero-aside {
+        grid-template-rows: auto auto;
+      }
+
+      .hero-image {
+        min-height: 280px;
+      }
+
+      .contact-panel a,
+      .contact-panel span,
+      .contact-item {
+        display: grid;
+        gap: 5px;
+      }
+
+      .metric-grid,
+      .framework,
+      .selected-grid {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 62px 0;
+      }
+
+      .pillar,
+      .metric,
+      .selected-card {
+        min-height: auto;
+      }
+
+      .pillar h3,
+      .selected-card h3 {
+        margin-top: 32px;
+      }
+
+      .career-item {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 24px 0;
+      }
+
+      .career-item p {
+        grid-column: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="返回首页">
+        <strong>罗蕾 Reyna</strong>
+        <span>Fashion Commerce Operator</span>
+      </a>
+      <div class="nav-links" aria-label="页面导航">
+        <a href="#framework">人货场</a>
+        <a href="#proof">经营成果</a>
+        <a href="#career">履历</a>
+        <a href="#selected">能力资产</a>
+        <a class="contact-link" href="#contact">联系</a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="top">
+    <header class="hero">
+      <div class="wrap hero-layout">
+        <div class="hero-main">
+          <div>
+            <p class="kicker">People · Merchandise · Place</p>
+            <h1>罗蕾<br>Reyna</h1>
+            <p class="title-cn">品牌女装全域经营负责人</p>
+            <p class="title-en">Senior Fashion Commerce Leader for High-AOV Womenswear</p>
+          </div>
+
+          <div class="summary">
+            <b>Personal Summary</b>
+            <p>
+              长期深耕高客单女装与品牌服饰经营，具备商品、平台、品牌方多重经验。擅长从“人货场”出发，综合拆解人群资产、货品结构、内容场景、渠道效率与利润模型，帮助品牌找到适合自身阶段的增长路径，并推动策略落地为可持续的经营结果。
+            </p>
+          </div>
+        </div>
+
+        <aside class="hero-aside" aria-label="个人品牌信息">
+          <img class="hero-image" src="assets/hero-alt-green-studio.png" alt="高客单女装品牌绿色工作室，团队在自然光下进行款式陈列、线稿复盘与经营数据讨论">
+          <div class="contact-panel">
+            <p>Open to Brand-Side Leadership</p>
+            <span><b>Base</b>上海 Shanghai</span>
+            <a href="mailto:klxe_y@hotmail.com"><b>Email</b>klxe_y@hotmail.com</a>
+            <span><b>WeChat</b>new_star777</span>
+          </div>
+        </aside>
+      </div>
+    </header>
+
+    <div class="metrics" aria-label="核心经营数据">
+      <div class="wrap metric-grid">
+        <div class="metric">
+          <strong>15+</strong>
+          <span>年服装零售与电商经验<br>Fashion retail & commerce</span>
+        </div>
+        <div class="metric">
+          <strong>10亿+</strong>
+          <span>内容电商渠道成交 GMV<br>Brand-side commerce scale</span>
+        </div>
+        <div class="metric">
+          <strong>50亿+</strong>
+          <span>平台侧年管理 GMV<br>Douyin industry operation</span>
+        </div>
+        <div class="metric">
+          <strong>63%</strong>
+          <span>接手后业务同比增长<br>YoY business growth</span>
+        </div>
+      </div>
+    </div>
+
+    <section id="framework">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-label">Operating Framework</p>
+            <h2>用人货场看全盘，而不是只看单一渠道。</h2>
+          </div>
+          <p>
+            高客单女装的增长，不只是流量问题。关键在于人群是否精准、货品是否有结构、内容场景是否承接品牌价值，以及最终是否能回到结算率、利润率与复购效率。
+          </p>
+        </div>
+
+        <div class="framework">
+          <article class="pillar">
+            <div class="num">01 / PEOPLE</div>
+            <h3>人群资产</h3>
+            <p>拆解新客、会员、高价值复购与品牌心智，判断不同平台承接的人群角色。</p>
+          </article>
+          <article class="pillar">
+            <div class="num">02 / MERCHANDISE</div>
+            <h3>货品结构</h3>
+            <p>从价格带、倍率、OTB、动销、库存、折扣与新品节奏，判断货盘是否支撑增长。</p>
+          </article>
+          <article class="pillar">
+            <div class="num">03 / PLACE</div>
+            <h3>内容场景</h3>
+            <p>让抖音、视频号、小红书、天猫承担不同经营任务，避免渠道动作互相抵消。</p>
+          </article>
+          <article class="pillar">
+            <div class="num">04 / BUSINESS</div>
+            <h3>经营结果</h3>
+            <p>用结算率、利润率、ROI、客单价和复购评价动作质量，推动团队从执行转向经营。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="proof" id="proof">
+      <div class="wrap proof-layout">
+        <div class="proof-statement">
+          <p class="section-label">Business Proof</p>
+          <h2>把品牌调性、平台增长和利润模型放到同一张图里。</h2>
+          <p>
+            适合需要从传统电商、内容电商到全域经营升级的品牌方，也适合需要理解高客单女装增长逻辑的平台与生态伙伴。
+          </p>
+        </div>
+
+        <div class="proof-list">
+          <article class="proof-item">
+            <small>Dazzle & d'zzit / Director, Content Commerce</small>
+            <h3>接手后推动内容电商业务同比增长 63%。</h3>
+            <p>统筹抖音、视频号、小红书等渠道，建立以结算率与利润率为核心的经营健康指标体系，自建利润测算模型与经营看板，推动业务从单一 GMV 导向转向长期经营效率。</p>
+          </article>
+          <article class="proof-item">
+            <small>Douyin E-commerce / Industry Operations Manager</small>
+            <h3>负责高客单女装品牌矩阵，年 GMV 超 50 亿。</h3>
+            <p>服务玛丝菲尔、朗姿、歌力思等一线女装品牌，个人承担组内超 30% 业绩，体量贡献排名组内第一，并以平台侧方法论陪跑品牌增长。</p>
+          </article>
+          <article class="proof-item">
+            <small>FARFETCH Tmall / Project Director</small>
+            <h3>从同比 -30%+ 扭转为同比 +20%+。</h3>
+            <p>负责奢品集合店 FARFETCH 天猫店铺总体运营，2023 上半年目标达成 120%，618 业绩同比 +40%，拉新目标完成 150%。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="career" id="career">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-label">Career Path</p>
+            <h2>商品底盘、平台视角、品牌全盘。</h2>
+          </div>
+          <p>
+            这条履历的价值不在于单点渠道经验，而在于完整经历过“货怎么来、人怎么找、场怎么建、账怎么算、团队怎么跑”。
+          </p>
+        </div>
+
+        <div class="career-list">
+          <article class="career-item">
+            <time>2025/05 - 至今</time>
+            <div>
+              <h3>地素时尚股份有限公司</h3>
+              <div class="role">内容电商总监 / Director, Content Commerce</div>
+            </div>
+            <p>统筹 d'zzit、DAZZLE 双品牌全域内容电商经营，覆盖直播、短视频、商品卡、达人矩阵与内容营销；团队一年内从 3 人扩张至 13 人。</p>
+          </article>
+          <article class="career-item">
+            <time>2023/09 - 2025/05</time>
+            <div>
+              <h3>字节跳动</h3>
+              <div class="role">抖音品牌女装行业运营 / Industry Operations Manager, Douyin E-commerce</div>
+            </div>
+            <p>负责高客单价女装品牌的平台运营管理，从运营策略、商品策略、达人运营三个维度为商家提供平台侧方法论与增长陪跑。</p>
+          </article>
+          <article class="career-item">
+            <time>2020/12 - 2023/09</time>
+            <div>
+              <h3>青木数字技术股份有限公司</h3>
+              <div class="role">项目总监 / Project Director</div>
+            </div>
+            <p>负责 FARFETCH 天猫店铺总体运营，并管理 ECCO、BA&SH、NIKOAND 等服饰类目项目，沉淀 TOP 款运营与大链接打造方法论。</p>
+          </article>
+          <article class="career-item">
+            <time>2018/10 - 2020/08</time>
+            <div>
+              <h3>上海万趣实业发展有限公司</h3>
+              <div class="role">商品部长 / Head of Merchandising</div>
+            </div>
+            <p>从 0 到 1 搭建商品团队，负责 IIIVIVINIKO、JANEPLUS 商品运营，管理全国 110 家店铺货品策略。</p>
+          </article>
+          <article class="career-item">
+            <time>2011/03 - 2018/10</time>
+            <div>
+              <h3>维格娜丝 / 中国衣恋</h3>
+              <div class="role">商品主管、商品企划主管 / Merchandising & Planning Lead</div>
+            </div>
+            <p>长期负责商品策略、商品企划、价格体系、上市节奏、产品结构分析与新品销售跟进，形成扎实商品经营底盘。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="selected" id="selected">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-label">Capability Assets</p>
+            <h2>我能带给品牌的，不只是渠道增长。</h2>
+          </div>
+          <p>
+            对高客单女装来说，真正的竞争力来自商品、人群、内容、渠道和组织的共同效率。
+          </p>
+        </div>
+
+        <div class="selected-grid">
+          <article class="selected-card">
+            <b>01 / 商品经营</b>
+            <h3>从货品经济学判断增长边界</h3>
+            <p>OTB、价格带、倍率、动销、库存、折扣、上新节奏与渠道流转，是判断品牌能否持续增长的底层变量。</p>
+          </article>
+          <article class="selected-card">
+            <b>02 / 平台增长</b>
+            <h3>让平台角色清楚，而不是重复发力</h3>
+            <p>抖音负责拉新走量，视频号承接高价值复购，小红书负责品牌种草，天猫沉淀确定性成交与货架效率。</p>
+          </article>
+          <article class="selected-card">
+            <b>03 / 组织机制</b>
+            <h3>把策略变成团队能跑的机制</h3>
+            <p>通过 KPI 设计、DP 管理、投流激励、竞争情报与经营看板，把高层判断落成日常动作和复盘节奏。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap contact-layout">
+        <div>
+          <p class="section-label">Contact</p>
+          <h2>聊聊品牌、岗位或长期合作。</h2>
+          <p>
+            适合品牌方电商负责人、全域经营负责人、高客单女装增长项目、平台行业运营及品牌经营顾问类机会。
+          </p>
+        </div>
+
+        <div class="contact-list" aria-label="联系方式">
+          <a class="contact-item" href="mailto:klxe_y@hotmail.com"><b>Email</b><span>klxe_y@hotmail.com</span></a>
+          <div class="contact-item"><b>WeChat</b><span>new_star777</span></div>
+          <div class="contact-item"><b>Base</b><span>Shanghai</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    罗蕾 Reyna · High-AOV Womenswear · People-Merchandise-Place Commerce Leadership
+  </footer>
+</body>
+</html>
