@@ -321,6 +321,41 @@
       background: var(--white);
     }
 
+    .method-visual {
+      display: grid;
+      grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
+      gap: clamp(24px, 4vw, 44px);
+      align-items: center;
+      margin-top: 28px;
+      padding: 26px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+    }
+
+    .method-visual img {
+      width: 100%;
+      aspect-ratio: 1.72;
+      object-fit: cover;
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+      filter: saturate(.92) contrast(1.02);
+    }
+
+    .method-visual h3 {
+      margin: 0;
+      color: var(--chocolate);
+      font-size: clamp(26px, 3.6vw, 44px);
+      line-height: 1.08;
+    }
+
+    .method-visual p {
+      margin: 18px 0 0;
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
     .pillar {
       min-height: 280px;
       padding: 28px;
@@ -391,6 +426,17 @@
       background: var(--white);
       border: 1px solid var(--line);
       border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .proof-item img {
+      width: calc(100% + 56px);
+      max-width: none;
+      margin: -28px -28px 24px;
+      aspect-ratio: 1.95;
+      object-fit: cover;
+      border-bottom: 1px solid var(--line);
+      filter: saturate(.9) contrast(1.02);
     }
 
     .proof-item small {
@@ -574,6 +620,7 @@
       .hero-layout,
       .section-head,
       .proof-layout,
+      .method-visual,
       .contact-layout {
         grid-template-columns: 1fr;
       }
@@ -774,6 +821,16 @@
             <p>用结算率、利润率、ROI、客单价和复购评价动作质量，推动团队从执行转向经营。</p>
           </article>
         </div>
+
+        <div class="method-visual">
+          <img src="assets/method-system.png" alt="电商经营系统方法论，包含人群、货品、内容场景与经营数据闭环">
+          <div>
+            <h3>从平台动作回到品牌经营系统。</h3>
+            <p>
+              The operating method connects audience insight, merchandise economics, content scenarios, channel roles, and review cadence. It helps teams avoid isolated channel tactics and build a repeatable business loop.
+            </p>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -789,16 +846,19 @@
 
         <div class="proof-list">
           <article class="proof-item">
+            <img src="assets/case-content-conversion.png" alt="品牌内容电商直播转化与产品展示工作台">
             <small>Dazzle & d'zzit / Director, Content Commerce</small>
             <h3>接手后推动内容电商业务同比增长 63%。</h3>
             <p>统筹抖音、视频号、小红书等渠道，建立以结算率与利润率为核心的经营健康指标体系，自建利润测算模型与经营看板，推动业务从单一 GMV 导向转向长期经营效率。</p>
           </article>
           <article class="proof-item">
+            <img src="assets/case-product-strategy.png" alt="高客单女装与品牌电商货品策略、包装和数据规划场景">
             <small>Douyin E-commerce / Industry Operations Manager</small>
             <h3>负责高客单女装品牌矩阵，年 GMV 超 50 亿。</h3>
             <p>服务玛丝菲尔、朗姿、歌力思等一线女装品牌，个人承担组内超 30% 业绩，体量贡献排名组内第一，并以平台侧方法论陪跑品牌增长。</p>
           </article>
           <article class="proof-item">
+            <img src="assets/case-data-review.png" alt="电商经营数据看板、利润复盘和商品样品工作台">
             <small>FARFETCH Tmall / Project Director</small>
             <h3>从同比 -30%+ 扭转为同比 +20%+。</h3>
             <p>负责奢品集合店 FARFETCH 天猫店铺总体运营，2023 上半年目标达成 120%，618 业绩同比 +40%，拉新目标完成 150%。</p>
